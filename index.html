@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/fonts.css">
+    <link rel="stylesheet" href="style/all.min.css">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Totembo</title>
+    <!-- apply the saved night theme before first paint (avoids a white flash) -->
+    <script>try { if (localStorage.getItem('totemboTheme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}</script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="header__nav">
+            <div class="container header__nav-content">
+                <a href="index.html" class="header__nav-logo">TOTEMBO</a>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="menu-button" aria-label="Меню"><span></span><span></span><span></span></label>
+                <!-- ul.header__nav-list>li*6>a.header__nav-link -->
+                <ul class="header__nav-list">
+                    <li><a href="#watches" class="header__nav-link">Часы</a></li>
+                    <li><a href="#" class="header__nav-link">Кольца</a></li>
+                    <li><a href="#" class="header__nav-link">Серьги</a></li>
+                    <li><a href="#" class="header__nav-link">Браслеты</a></li>
+                    <li><a href="#" class="header__nav-link">Клатчи</a></li>
+                    <li><a href="#" class="header__nav-link">Цепочки</a></li>
+                </ul>
+                <div class="header__nav-icons">
+                    <button class="header-theme header__nav-icon" id="themeToggle" type="button" aria-label="Тёмная тема" aria-pressed="false"><i class="far fa-moon"></i></button>
+                    <button class="header__nav-lang">RU</button>
+                    <button class="header-wish header__nav-icon" id="openWish" type="button" aria-label="Избранное"><i class="far fa-heart"></i><span id="wishCount">0</span></button>
+                    <button class="header-cart header__nav-icon" id="openCart" type="button" aria-label="Корзина"><i class="fas fa-shopping-cart"></i><span id="cartCount">0</span></button>
+                    <button class="header-user header__nav-icon" id="openUser" type="button" aria-label="Личный кабинет"><i class="far fa-user"></i></button>
+                    <button class="header-search header__nav-icon" id="openSearch" type="button" aria-label="Поиск"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </nav>
+
+        <div class="header__intro container">
+            <div class="header__intro-left">
+                <div class="header__intro-card">
+                    <span class="header__intro-card-sale">50%</span>
+                    <img src="img/intro1.png" alt="">
+                    <div class="header__intro-card-info">
+                        <p class="header__intro-card-txt">Мужские часы</p>
+                        <h3 class="header__intro-card-name">Pierre Lannier</h3>
+                        <p class="header__intro-card-price">1 280 000 UZS</p>
+                    </div>
+                </div>
+                <div class="header__intro-card">
+                    <span class="header__intro-card-sale">20%</span>
+                    <img src="img/intro2.png" alt="">
+                    <div class="header__intro-card-info">
+                        <p class="header__intro-card-txt">Мужские часы</p>
+                        <h3 class="header__intro-card-name">Swiss Military Chrono</h3>
+                        <p class="header__intro-card-price">1 500 000 UZS</p>
+                    </div>
+                </div>
+            </div>
+            <div class="header__intro-right">
+                <span class="header__intro-card-sale">50%</span>
+                <img src="img/intro3.png" alt="">
+                <div class="header__intro-card-info">
+                    <p class="header__intro-card-txt">Мужские часы</p>
+                    <h3 class="header__intro-card-name">Pierre Lannier</h3>
+                    <p class="header__intro-card-price">1 280 000 UZS</p>
+                </div>
+            </div>
+        </div>
+        <div class="header_end container">
+            <h2 class="header_h2_end">Лидеры продаж</h2>
+        </div>
+    </header>
+    <main class="main">
+        <section class="section-1" id="watches">
+            <div class="container section__1">
+                <div class="cards">
+                    <div class="cards_1">
+                      <span class="cards_span">NEW</span>
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                        <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-1.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">Cartier</h3>
+                        <p class="cards_p" >1 300 000 UZS</p>
+                      </div>
+                </div>
+                     <div class="cards">
+                    <div class="cards_1">
+                      <span class="cards_span">25%</span>
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-2.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">Audemars Piguet</h3>
+                        <p class="cards_p" >1 420 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards cards-3">
+                    <div class="cards_1">
+                      <span class="cards_span">30%</span>
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-3.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info info__3">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3"> Tag Heuer Carrera Space</h3>
+                        <p class="cards_p" > 950 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards">
+                    <div class="cards_1">
+                      <span class="cards_span">10%</span>
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-4.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">Cartier</h3>
+                        <p class="cards_p" >1 300 000 UZS</p>
+                      </div>
+                </div>
+                        <div class="cards cards-5">
+                    <div class="cards_1">
+                      <!-- <span class="cards_span">NEW</span> -->
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-5.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">Spikes</h3>
+                        <p class="cards_p" > 350 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards cards-5">
+                    <div class="cards_1 ">
+                      <!-- <span class="cards_span">NEW</span> -->
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-6.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">Rolex</h3>
+                        <p class="cards_p" >1 357 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards">
+                    <div class="cards_1">
+                      <span class="cards_span">50%</span>
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-7.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">Pierre Lannier</h3>
+                        <p class="cards_p" >1 280 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards">
+                    <div class="cards_1">
+                      <span class="cards_span">30%</span>
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-8.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">TIAMO</h3>
+                        <p class="cards_p" >1 000 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards cards-3">
+                    <div class="cards_1">
+                      <span class="cards_span">20%</span>
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-9.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info info__3">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3"> Tag Heuer Carrera Space</h3>
+                        <p class="cards_p" >1 800 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards cards-5">
+                    <div class="cards_1 cards-3 ">
+                      <!-- <span class="cards_span">NEW</span> -->
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-10.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">Montblanc</h3>
+                        <p class="cards_p" > 900 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards">
+                    <div class="cards_1">
+                      <span class="cards_span">50%</span>
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-11.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">Jaeger-LeCoultre</h3>
+                        <p class="cards_p" >1 469 000 UZS</p>
+                      </div>
+                </div>
+                               <div class="cards cards-5">
+                    <div class="cards_1">
+                      <!-- <span class="cards_span">NEW</span> -->
+                    </div>
+                    <div class="logotip">
+                        <button class="cards__logo add-to-wish" type="button" aria-label="Добавить в избранное" aria-pressed="false"><i class="far fa-heart"></i></button>
+                      <button class="cards__logo add-to-cart" type="button" aria-label="Добавить в корзину"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="imgh">
+                         <img class="img_card" src="./img/section-12.svg" alt="">
+                    </div>
+                    
+
+                    
+
+                    
+                      <div class="cards_info">
+                        <p class="cards_p"> Мужские часы </p>
+                        <h3 class="cards_h3">HOCKEY</h3>
+                        <p class="cards_p">750 000 UZS</p>
+                      </div>
+                </div>
+            </div>
+            <div class="section__1-end">
+                    <h2 class="h2_end-section">Еще</h2>
+            </div>
+
+            
+        </section>
+        <section class="section__2">
+            <div class="header_end container">
+            <h2 class="header_h2_end">Последние новости</h2>
+        </div>
+        <div class="section-2-intro">
+
+        </div>
+         <div class="container section-2_intro">
+                <div class="intro-card-section">
+                    <div class="span-section_">
+                        <span class="span_sections-title">Советы</span>
+                    </div>
+                    <div class="section-2-titls">
+                        <h3 class="section-card-h3">Как выбрать первые японские часы – советы эксперта</h3>
+                        <p class="section__2_subtitls">Задумавшись о том, какие японские часы приобрести, следует держать в уме
+                            следующие цифры: в
+                            Японии существуют около 2800 фирм, так или иначе связанных с часовым ...</p>
+                            <div class="blackk">
+                           <i class="far fa-clock clock"></i>
+                           <p class="section-2-subtitls"> 19.04.2021 | 17:30</p>
+                            </div>
+                         
+
+                    </div>
+
+                </div>
+                <div class="intro-card-section2">
+                    <div class="span-section_">
+                        <span class="span_sections-title">Советы</span>
+                    </div>
+                    <div class="section-2-titls">
+                        <h3 class="section-card-h3">HAIQIN Мужские роскошные механические часы приобрести</h3>
+                        <p class="section__2_subtitls">Водонепроницаемые часы с двойным турбийоном мужские автоматические часы —
+                            купить товар онлайн с бесплатной доставкой до всему миру!
+                        </p>
+                        <div class="blackk">
+                               <i class="far fa-clock clock"></i>
+                               <p class="section-2-subtitls">20.05.2021 | 18:30</p>
+                        </div>
+                        
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+              <div class="container container-footer">
+            <div class="footer-1">
+               <h2 class="footer-titls">TOTEMBO</h2>
+                <a class="footer_a_h4" href="#"><h4>Скидки</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Блог</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Частые вопросы</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Доставка</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Гарантия</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Возврат</h4></a>
+            </div>
+             <div class="footer-1">
+               <h3 class="footer_h3">Товары</h3>
+                <a class="footer_a_h4" href="#watches"><h4>Часы</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Кольца</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Серьги</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Браслеты</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Клатчи</h4></a>
+                <a class="footer_a_h4" href="#"><h4>Цепочки</h4></a>
+            </div>
+            <div class="footer_end">
+                <h3 class="footer_h3 h3-footer-end">Контакты</h3>
+                <p class="footer___3">Ул. Аския, Яккасарайский район, Ташкент, Узбекистан</p>
+                <span class="footer___3 cll">+998 97 777 77 97</span><span class="footer___3 span_footer">+998 97 777 79 97</span>
+                <p class="footer___3">totembo@exapmle.com</p>
+
+                <p class="footer___3 lllll">СОЦИАЛЬНЫЕ СЕТИ</p>
+            </div>
+            
+        </div>
+        <div class="img">
+            <a href="#"><img src="./img/fa-brands_facebook-square.svg" alt=""></a>
+            <a href="#"><img src="./img/instagram.png" alt=""></a>
+            <a href="#"><img src="./img/fa-brands_twitter-square.svg" alt=""></a>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+        <div class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+            <button class="cart-close" id="closeCart" type="button" aria-label="Закрыть">&times;</button>
+            <h2 id="cartTitle">Корзина</h2>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-empty" id="cartEmpty">Корзина пока пустая</div>
+            <div class="cart-bottom">
+                <div class="cart-total"><span>Итого:</span><strong id="cartTotal">0 UZS</strong></div>
+                <button class="checkout-btn" id="checkoutBtn" type="button">Заказать</button>
+            </div>
+            <form class="checkout-form" id="checkoutForm">
+                <input id="customerName" type="text" placeholder="Ваше имя" required autocomplete="name">
+                <input id="customerPhone" type="tel" placeholder="Номер телефона" required pattern="\+?[0-9\s\-\(\)]{7,20}" title="Введите номер телефона, например +998 97 777 77 97" autocomplete="tel">
+                <button type="submit">Подтвердить заказ</button>
+            </form>
+            <div class="order-success" id="orderSuccess"></div>
+        </div>
+    </div>
+
+    <div class="cart-overlay" id="wishOverlay" aria-hidden="true">
+        <div class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="wishTitle">
+            <button class="cart-close" id="closeWish" type="button" aria-label="Закрыть">&times;</button>
+            <h2 id="wishTitle">Избранное</h2>
+            <div id="wishItems" class="cart-items"></div>
+            <div class="cart-empty" id="wishEmpty">В избранном пока ничего нет</div>
+        </div>
+    </div>
+
+    <div class="cart-overlay" id="userOverlay" aria-hidden="true">
+        <div class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="userTitle">
+            <button class="cart-close" id="closeUser" type="button" aria-label="Закрыть">&times;</button>
+            <h2 id="userTitle">Вход</h2>
+            <form class="checkout-form visible" id="loginForm">
+                <p class="user-text">Войдите, чтобы быстрее оформлять заказы и видеть историю покупок.</p>
+                <input id="loginName" type="text" placeholder="Ваше имя" required pattern=".*\S.*" title="Введите ваше имя" autocomplete="name">
+                <input id="loginPhone" type="tel" placeholder="Номер телефона" required pattern="\+?[0-9\s\-\(\)]{7,20}" title="Введите номер телефона, например +998 97 777 77 97" autocomplete="tel">
+                <button type="submit">Войти</button>
+            </form>
+            <div class="user-profile" id="userProfile">
+                <p class="user-hello">Здравствуйте, <b id="userName"></b>!</p>
+                <p class="user-phone" id="userPhone"></p>
+                <div class="user-links">
+                    <button type="button" id="userWish"><i class="far fa-heart"></i> Избранное <span id="userWishCount">0</span></button>
+                    <button type="button" id="userCart"><i class="fas fa-shopping-cart"></i> Корзина <span id="userCartCount">0</span></button>
+                </div>
+                <h3 class="user-subtitle">Мои заказы</h3>
+                <div class="user-orders" id="userOrders"></div>
+                <button type="button" class="user-logout" id="logoutBtn">Выйти</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+        <div class="search-box" role="dialog" aria-modal="true" aria-label="Поиск">
+            <div class="search-field">
+                <i class="fas fa-search"></i>
+                <input id="searchInput" type="search" placeholder="Поиск: Rolex, Cartier, 950 000…" autocomplete="off" aria-label="Поиск товаров">
+                <button class="search-close" id="closeSearch" type="button" aria-label="Закрыть">&times;</button>
+            </div>
+            <p class="search-status" id="searchStatus" aria-live="polite"></p>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
